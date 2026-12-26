@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.ruspoint.app",
+        "sha256_cert_fingerprints": ["B9:68:5F:51:64:5B:C0:36:65:CA:EF:A7:4C:B7:9B:2F:30:97:7B:6A:CB:F4:AB:A7:35:30:C2:35:BC:B3:76:55"]
+      }
+    }]
